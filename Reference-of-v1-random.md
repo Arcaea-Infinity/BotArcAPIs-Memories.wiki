@@ -12,7 +12,7 @@ The default range is 1 to 11.
     "status": 0,
     "content": {
         "id": "grievouslady",
-        "difficultly": 11
+        "rating_class": 2
     }
 }
 ```
