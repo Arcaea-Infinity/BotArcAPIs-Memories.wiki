@@ -1,7 +1,7 @@
 | arguments   | description | optional |
 |:------------|:------------|:---------|
 |usercode     | 9-digit user code | **NO** |
-|hasrecent    | returns recent played data <br/> when set **true** and this user has submitted score  | **YES** |
+|recent       | returns recent played data <br/> when set **true** and this user has submitted score  | **YES** |
 
 ## Return data
 
