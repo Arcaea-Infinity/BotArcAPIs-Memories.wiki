@@ -8,3 +8,4 @@
   + [v1/userinfo](Reference-of-v1-userinfo)
   + [v1/userbest](Reference-of-v1-userbest)
   + [v1/songinfo](Reference-of-v1-songinfo)
+  + [v1/random](Reference-of-v1-random)
