@@ -2,9 +2,11 @@
 |:------------|:------------|:---------|
 |start        | range of start | **YES** when `end` is not passed in  |
 |end          | range of end | **YES** |
-|info         | returns song info when set **true** | **YES** |
+|info         | returns song info <br/> when set **true** | **YES** |
 
 The default range is 1 to 11. 
+
+`content.song_info` field is same as [v1/songinfo](Reference-of-v1-songinfo)
 
 ## Return data
 
