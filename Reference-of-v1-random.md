@@ -6,7 +6,7 @@
 
 The default range is 1 to 11. 
 
-`content.song_info` field is same as [v1/songinfo](Reference-of-v1-songinfo)
+`content.song_info` is same as [v1/songinfo](Reference-of-v1-songinfo)
 
 ## Return data
 
