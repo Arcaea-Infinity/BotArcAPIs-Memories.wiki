@@ -2,7 +2,7 @@
 |:------------|:------------|:---------|
 |start        | range of start | **YES** when `end` is not passed in  |
 |end          | range of end | **YES** |
-|info         | returns song info if set **true** | **YES** |
+|info         | returns song info when set **true** | **YES** |
 
 The default range is 1 to 11. 
 
