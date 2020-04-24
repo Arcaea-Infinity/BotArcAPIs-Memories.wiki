@@ -32,7 +32,7 @@
                 "character": 0,
                 "is_skill_sealed": false,
                 "is_char_uncapped": false,
-                "rating": 0.0
+                "rating": 0.0000
             },
             // more data....
         ]
