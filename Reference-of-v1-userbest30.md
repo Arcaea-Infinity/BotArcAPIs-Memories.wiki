@@ -9,7 +9,7 @@
  - `recent10_avg` will be zero when user ptt is hidden (also is the grayscale)
  - `best30_list` length maybe less than 30 (usually happens on new players)
 
-```json
+```jsonc
 {
     "status": 0,
     "content": {
