@@ -4,6 +4,7 @@ List of all available fields
 |:-------------------|:------------|
 | SERVER_PORT        | port to provide your service |
 | BOTARCAPI_VERSTR   | specific version and name you love |
+| ARCAPI_RETRY       | retry count when request failing |
 | ARCAPI_VERSION     | latest Arcaea api version |
 | ARCAPI_APPVERSION  | latest Arcaea client version |
 | ARCAPI_USERAGENT   | user-agent for Arcaea client |
