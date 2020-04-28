@@ -7,7 +7,7 @@
 - [v1/songinfo](Reference-of-v1-songinfo)
 - [v1/random](Reference-of-v1-random)
 
-### Persistent API
+### Forward API (for persistent querying)
 - [v1/arc/alloc](Reference-of-v1-arc-alloc)
 - [v1/arc/forward](Reference-of-v1-arc-forward)
 - [v1/arc/recycle](Reference-of-v1-arc-recycle)
