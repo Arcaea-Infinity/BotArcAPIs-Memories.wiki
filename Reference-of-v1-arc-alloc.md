@@ -1,7 +1,7 @@
 | arguments   | description | optional |
 |:------------|:------------|:---------|
 |time     | time sec | **YES** |
-|clear    | pre-clear the friend list <br/> if set **true** | **YES** |
+|clear    | pre-clear the friend list <br/> when set **true** | **YES** |
 
 Allocate an temporarily access token for persistent querying.  
 Token will be recycled when time limit exceed.  
