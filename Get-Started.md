@@ -15,10 +15,12 @@ Maybe you need install `node-pre-gyp` to install sqlite3 and sqlite-async node m
 $ npm i -g node-pre-gyp
 ```
 
-## Initialize node modules
+## Compile the project
 ```bash
-$ cd ./botarcapi
-$ npm i
+$ cd ./botarcapi \
+  && npm i \
+  && npm i -g typescript \
+  && tsc --build tsconfig.json
 ```
 
 ## Start service
@@ -27,7 +29,7 @@ $ npm start
 ```
 
 ## Configs
-You could edit `source/corefunc/config.js` directly
+You could edit `source/corefunc/config.ts` directly
 
 [Click here](Global-Config) to view all available field
 
