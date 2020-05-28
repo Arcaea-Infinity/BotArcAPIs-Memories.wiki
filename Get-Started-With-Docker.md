@@ -41,7 +41,7 @@ services:
 You should using persistent storage to protect your data **otherwise your data will loss when docker container exit**
 
 ### BOTARCAPI_CONFIG
-this is an environment variable to storage a json 
+this is an environment variable which storage a json 
 used to passing your custom config to framework
 
 [Click here](Global-Config) to view all available field
