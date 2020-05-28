@@ -5,7 +5,7 @@
 ## Return data
 
 **return songid only**  
-you could using [songinfo](Reference-of-v1-songinfo) to obtain full song information
+you could using [songinfo](Reference-of-v2-songinfo) to obtain full song information
 
 ```json
 {
