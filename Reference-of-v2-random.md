@@ -4,9 +4,21 @@
 |end          | range of end | **YES** |
 |info         | returns song info <br/> when set **true** | **YES** |
 
-The default range is 1 to 11. 
+The default range is 2 to 23.
 
-`content.song_info` is same as [v1/songinfo](Reference-of-v1-songinfo)
+For easy to storage and more compatible  
+We expanded the song rating table from  
+
+1 2 3 4 5 6 7 8 9 9+ 10 10+ 11  
+
+to  
+
+1 1+ 2 2+ 3 3+ 4 4+ 5 5+ 6 6+ 7 7+ 8 8+ 9 9+ 10 10+ 11 11+  
+
+So the algorithm is **(ratingNumber x 2) + (ratingPlus ? 1 : 0)**  
+As you can see, now the range is 2 to 23.
+
+`content.song_info` is same as [v2/songinfo](Reference-of-v2-songinfo)
 
 ## Return data
 
@@ -14,40 +26,44 @@ The default range is 1 to 11.
 {
     "status": 0,
     "content": {
-        "id": "grievouslady",
+        "id": "ifi",
         "rating_class": 2,
         "song_info": {
-            "id": "grievouslady",
+            "id": "ifi",
             "title_localized": {
-                "en": "Grievous Lady"
+                "en": "#1f1e33"
             },
-            "artist": "Team Grimoire vs Laur",
-            "bpm": "210",
-            "bpm_base": 210,
-            "set": "yugamu",
-            "audioTimeSec": 141,
+            "artist": "かめりあ(EDP)",
+            "bpm": "181",
+            "bpm_base": 181,
+            "set": "vs",
+            "audioTimeSec": 163,
             "side": 1,
             "remote_dl": true,
             "world_unlock": false,
-            "date": 1509667208,
+            "date": 1590537604,
             "difficulties": [
                 {
                     "ratingClass": 0,
-                    "chartDesigner": "迷路第一層",
-                    "jacketDesigner": "シエラ",
-                    "rating": 6.5
+                    "chartDesigner": "夜浪",
+                    "jacketDesigner": "望月けい",
+                    "rating": 5,
+                    "ratingReal": 5.5
                 },
                 {
                     "ratingClass": 1,
-                    "chartDesigner": "迷路第二層",
-                    "jacketDesigner": "シエラ",
-                    "rating": 9.1
+                    "chartDesigner": "夜浪",
+                    "jacketDesigner": "望月けい",
+                    "rating": 9,
+                    "ratingReal": 9.2
                 },
                 {
                     "ratingClass": 2,
-                    "chartDesigner": "迷路深層",
-                    "jacketDesigner": "シエラ",
-                    "rating": 11.2
+                    "chartDesigner": "夜浪 VS 東星 \"Convergence\"",
+                    "jacketDesigner": "望月けい",
+                    "rating": 10,
+                    "ratingReal": 10.9,
+                    "ratingPlus": true
                 }
             ]
         }
