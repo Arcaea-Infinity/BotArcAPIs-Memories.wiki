@@ -44,10 +44,11 @@
 |-5      | this song is not recorded in the database |
 |-6      | too many records |
 |-7      | internal error |
-|-8      | allocate an arc account failed |
-|-9      | clear friend list failed |
-|-10     | add friend failed |
-|-11     | internal error occurred |
+|-8      | this song has no beyond level |
+|-9      | allocate an arc account failed |
+|-10     | clear friend list failed |
+|-11     | add friend failed |
 |-12     | internal error occurred |
-|-13     | not played yet |
+|-13     | internal error occurred |
+|-14     | not played yet |
 |-233    | unknown error occurred |
