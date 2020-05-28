@@ -8,7 +8,7 @@
 - [v1/songalias](Reference-of-v1-songalias)
 - [v1/random](Reference-of-v1-random)
 
-### Forward API (for persistent querying)
+### Forward API (Extra)
 - [v1/arc/alloc](Reference-of-v1-arc-alloc)
 - [v1/arc/forward](Reference-of-v1-arc-forward)
 - [v1/arc/recycle](Reference-of-v1-arc-recycle)
