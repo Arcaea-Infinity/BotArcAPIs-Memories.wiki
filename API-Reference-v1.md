@@ -1,4 +1,4 @@
-> Current API version is **v2**
+> Current API version is **[v2](API-Reference-v2)**  
 
 ### Standard API
 - [v1/userinfo](Reference-of-v1-userinfo)
