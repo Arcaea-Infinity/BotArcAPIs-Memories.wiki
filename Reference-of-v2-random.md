@@ -6,7 +6,7 @@
 
 The default range is 2 to 23.
 
-For easy to storage and compatibility  
+For easier storage and higher compatibility  
 We expanded the song rating table from  
 
 1 2 3 4 5 6 7 8 9 9+ 10 10+ 11  
