@@ -6,7 +6,7 @@
 
 The default range is 2 to 23.
 
-For easy to storage and more compatible  
+For easy to storage and compatibility  
 We expanded the song rating table from  
 
 1 2 3 4 5 6 7 8 9 9+ 10 10+ 11  
@@ -15,7 +15,7 @@ to
 
 1 1+ 2 2+ 3 3+ 4 4+ 5 5+ 6 6+ 7 7+ 8 8+ 9 9+ 10 10+ 11 11+  
 
-So the algorithm is **(ratingNumber x 2) + (ratingPlus ? 1 : 0)**  
+So the algorithm is **(ratingNumber * 2) + (ratingPlus ? 1 : 0)**  
 As you can see, now the range is 2 to 23.
 
 `content.song_info` is same as [v2/songinfo](Reference-of-v2-songinfo)
