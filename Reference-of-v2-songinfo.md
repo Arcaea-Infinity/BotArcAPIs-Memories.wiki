@@ -8,7 +8,7 @@
 
  - `title_localized.ja` maybe null, but `title_localized.en` always exist
  - append `ratingReal` in the difficulties contains the real song rating
- - append `ratingPlus` to specific the song has `+` suffix, like **9+**, **10+**
+ - append `ratingPlus` to specific the song level which has `+` suffix, like **9+**, **10+**
  - replace `audioPreview` and `audioPreviewEnd` into `audioTimeSec`
 
 ```json
