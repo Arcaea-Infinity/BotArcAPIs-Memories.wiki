@@ -1,5 +1,5 @@
 Generate the connect password.  
-See [https://lowest.world/](https://lowest.world/)
+See [https://lowest.world/](https://lowest.world/) for more information.
 
 ## Return data
 
