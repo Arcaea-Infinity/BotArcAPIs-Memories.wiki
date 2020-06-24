@@ -5,6 +5,7 @@
 - [v2/songinfo](Reference-of-v2-songinfo)
 - [v2/songalias](Reference-of-v2-songalias)
 - [v2/random](Reference-of-v2-random)
+- [v2/connect](Reference-of-v2-connect)
 
 ### Forward API (Extra)
 - [v2/arc/alloc](Reference-of-v2-arc-alloc)
