@@ -26,9 +26,9 @@ services:
       BOTARCAPI_CONFIG: |
         {
           "SERVER_PORT": 80
-          "BOTARCAPI_VERSTR": "v0.0.8",
+          "BOTARCAPI_VERSTR": "v0.0.9",
           "ARCAPI_VERSION": 12,
-          "ARCAPI_APPVERSION": "3.0.6c",
+          "ARCAPI_APPVERSION": "3.1.0c",
           "ARCAPI_USERAGENT": "Grievous Lady (Linux; U; Android 2.3.3; BotArcAPI)",
           "LOG_LEVEL": 0
         }
