@@ -29,9 +29,16 @@ $ npm start
 ```
 
 ## Configs
-You could edit `source/corefunc/config.ts` directly
+You could edit `source/corefunc/config.ts` directly or using environment variables via batch or sh scripts.
+
+For example (windows)
+
+``` batch
+@echo off
+set BOTARCAPI_CONFIG={"SERVER_PORT": 80, "BOTARCAPI_VERSTR": "Hello"}
+npm start
+pause
+```
+
 
 [Click here](Global-Config) to view all available field
-
-
-
