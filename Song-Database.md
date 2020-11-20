@@ -8,6 +8,5 @@ You could [download](../releases) database to `DATABASE_PATH` then override.
 ## Using songlist
 Copy songlist file to `DATABASE_PATH` and restart the service, then the script will auto-detect and update the database. This operation will not erase your original data, only compare and update fields as needed. 
 
-Using release version of song database for first-time deploying is recommended. And use songlist to update database every time when Arcaea released new version.
-
-Of course you could add your own song alias in the database.
+Using release version of song database for first-time deploying is recommended.   
+You could add your own song alias in the database.
