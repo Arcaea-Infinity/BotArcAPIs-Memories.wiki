@@ -1,4 +1,4 @@
-Song database provides all of the song information of Arcaea. Before using the song database you should deploy service first.
+Song database provides all of the song information of Arcaea. Before using the song database you should deploy the service first.
 
 There are double ways to load song data in your song database.
 
