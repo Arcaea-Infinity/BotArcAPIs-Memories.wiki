@@ -11,6 +11,7 @@
   + [v2/userbest30](Reference-of-v2-userbest30)
   + [v2/songinfo](Reference-of-v2-songinfo)
   + [v2/songalias](Reference-of-v2-songalias)
+  + [v2/update](Reference-of-v2-update)
   + [v2/random](Reference-of-v2-random)
   + [v2/connect](Reference-of-v2-connect)
   + [v2/arc/alloc](Reference-of-v2-arc-alloc)
