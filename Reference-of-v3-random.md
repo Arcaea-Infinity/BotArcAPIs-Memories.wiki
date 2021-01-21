@@ -18,7 +18,7 @@ to
 So the algorithm is **(ratingNumber * 2) + (ratingPlus ? 1 : 0)**  
 As you can see, now the range is 2 to 23.
 
-`content.song_info` is same as [v3/songinfo](Reference-of-v3-songinfo)
+`content.song_info` is same with [v3/songinfo](Reference-of-v3-songinfo)
 
 ## Return data
 
