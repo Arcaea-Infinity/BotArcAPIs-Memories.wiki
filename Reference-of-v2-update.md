@@ -1,4 +1,4 @@
-Fetch latest release and direct download url.
+Fetch latest release and offer a direct download url.
 
 ## Return data
 
