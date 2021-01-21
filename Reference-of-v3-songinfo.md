@@ -36,7 +36,7 @@
                 "jacketDesigner": "望月けい",
                 "rating": 5,
                 "ratingReal": 5.5,
-				"totalNotes": 765
+		"totalNotes": 765
             },
             {
                 "ratingClass": 1,
@@ -44,7 +44,7 @@
                 "jacketDesigner": "望月けい",
                 "rating": 9,
                 "ratingReal": 9.2,
-				"totalNotes": 1144
+		"totalNotes": 1144
             },
             {
                 "ratingClass": 2,
@@ -53,7 +53,7 @@
                 "rating": 10,
                 "ratingReal": 10.9,
                 "ratingPlus": true,
-				"totalNotes": 1576
+		"totalNotes": 1576
             }
         ]
     }
