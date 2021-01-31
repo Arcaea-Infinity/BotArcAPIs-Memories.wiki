@@ -4,7 +4,7 @@
 |clear    | pre-clear the friend list <br/> when set **true** | **YES** |
 
 Allocate a temporarily access token for persistent querying.  
-Token will be recycled when time limit exceed.  
+Token will be recycled while time limit exceed.  
 **The default time limit is 30 sec.**
 
 ## Return data
