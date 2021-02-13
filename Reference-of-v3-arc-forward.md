@@ -56,9 +56,9 @@ friend_code=000000001
 ## Example 0x01
 
 ### GET request
-> https://example.com/ **v2/arc/forward** /score/song/friend?song_id=grievouslady&difficulty=2&start=0&limit=1
+> https://example.com/ **v3/arc/forward** /score/song/friend?song_id=grievouslady&difficulty=2&start=0&limit=1
 ```raw
-GET https://example.com/v2/arc/forward/score/song/friend?song_id=grievouslady&difficulty=2&start=0&limit=1 HTTP/1.1
+GET https://example.com/v3/arc/forward/score/song/friend?song_id=grievouslady&difficulty=2&start=0&limit=1 HTTP/1.1
 Accept-Encoding: identity
 Authorization: Bearer YOUR ACCESS TOKEN
 Connection: Keep-Alive
