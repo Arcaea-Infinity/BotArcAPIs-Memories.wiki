@@ -12,10 +12,10 @@ This API can forward the request to original arcapi
 ## Example 0x00
 
 ### POST request
-> https://example.com/ **v2/arc/forward** /friend/me/add
+> https://example.com/ **v3/arc/forward** /friend/me/add
 
 ```raw
-POST https://example.com/v2/arc/forward/friend/me/add HTTP/1.1
+POST https://example.com/v3/arc/forward/friend/me/add HTTP/1.1
 Accept-Encoding: identity
 Authorization: Bearer YOUR ACCESS TOKEN
 Connection: Keep-Alive
