@@ -18,3 +18,4 @@
   + [v3/arc/alloc](Reference-of-v3-arc-alloc)
   + [v3/arc/forward](Reference-of-v3-arc-forward)
   + [v3/arc/recycle](Reference-of-v3-arc-recycle)
+- [API Reference v4 (not yet)](API-Reference-v4)
