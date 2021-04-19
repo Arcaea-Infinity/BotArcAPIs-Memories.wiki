@@ -10,7 +10,17 @@ Return all of the aliases about this song.
 {
     "status": 0,
     "content": {
-        "id": "grievouslady"
+        "alias": [
+            "GL",
+            "对立拉窗帘",
+            "对立掀窗帘",
+            "悲痛淑女",
+            "拉开窗帘",
+            "疼女",
+            "病女",
+            "痛女",
+            "里黑"
+        ]
     }
 }
 ```
