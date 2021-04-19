@@ -7,7 +7,7 @@
 - [v4/song/alias](Reference-of-v4-song-alias)  *(changed)*
 - [v4/song/info](Reference-of-v4-song-info)
 - [v4/song/random](Reference-of-v4-random)  *(changed)*
-- [v4/song/rating](Reference-of-v4-random)  *(new)*
+- [v4/song/rating](Reference-of-v4-rating)  *(new)*
 
 ### Others
 - [v4/connect](Reference-of-v4-connect)
