@@ -4,7 +4,7 @@
 - [v4/user/info](Reference-of-v4-user-info)
 
 ### Song Info API
-- [v4/song/alias](Reference-of-v4-song-alias)
+- [v4/song/alias](Reference-of-v4-song-alias)  *!new*
 - [v4/song/info](Reference-of-v4-song-info)
 - [v4/song/random](Reference-of-v4-random)
 - [v4/song/rating](Reference-of-v4-random)  *!new*
