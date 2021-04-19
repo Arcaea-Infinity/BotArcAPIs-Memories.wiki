@@ -10,7 +10,7 @@
  - `recent_score` changed to an array, may be null.
  - The items in `recent_score` may be less than expected.
  - The recent records in `recent_score` come from the local database.   
-   When someone triggered the search, it will be updated. NOT arcapi hack.
+   When someone triggered the search, it will be updated. Is NOT arcapi hack.
 
 ```cjson
 {
