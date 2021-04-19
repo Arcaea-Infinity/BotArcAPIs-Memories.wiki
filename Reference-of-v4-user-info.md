@@ -48,7 +48,8 @@
                 "time_played": 233333,
                 "modifier": 0,
                 "rating": 0
-            }
+            },
+            // more data... up to 7 scores
         ],
         "character": 0,
         "join_date": 1145141145141,
