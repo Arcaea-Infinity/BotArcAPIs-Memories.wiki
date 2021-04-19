@@ -27,7 +27,6 @@
     "content": {
         "id": "ifi",
         "rating_class": 2
-        }
     }
 }
 ```
