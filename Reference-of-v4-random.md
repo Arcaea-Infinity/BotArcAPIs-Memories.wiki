@@ -17,8 +17,8 @@
    So the algorithm is **(ratingNumber * 2) + (ratingPlus ? 1 : 0)**  
    As you can see, now the range is 2 to 23.
 
- - We removed the full song info output feature in this version.   
-   If you want to get the song info in the same request, Please reference the [batch api]().
+ - We removed the full song info output feature in this version.  
+   Make it clean and dry. If you want to get the song info in the same request, Please reference the [batch api]().
 
 ## Return data
 
