@@ -1,17 +1,17 @@
 ### User Info API
 - [v4/user/best](Reference-of-v4-user-best)
 - [v4/user/best30](Reference-of-v4-user-best30)
-- [v4/user/info](Reference-of-v4-user-info)
+- [v4/user/info](Reference-of-v4-user-info) *(changed)*
 
 ### Song Info API
-- [v4/song/alias](Reference-of-v4-song-alias)  *!changed*
+- [v4/song/alias](Reference-of-v4-song-alias)  *(changed)*
 - [v4/song/info](Reference-of-v4-song-info)
-- [v4/song/random](Reference-of-v4-random)  *!changed*
-- [v4/song/rating](Reference-of-v4-random)  *!new*
+- [v4/song/random](Reference-of-v4-random)  *(changed)*
+- [v4/song/rating](Reference-of-v4-random)  *(new)*
 
 ### Others
 - [v4/connect](Reference-of-v4-connect)
 - [v4/update](Reference-of-v4-update)
-- [v4/batch](Reference-of-v4-batch)  *!new*
+- [v4/batch](Reference-of-v4-batch)  *(new)*
 
 ### ~~Forward API (Extra)~~ (removed)
