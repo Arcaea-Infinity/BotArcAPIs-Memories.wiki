@@ -49,14 +49,14 @@ Send the request and got the result
     ]
 }
 ```
-Congratulations!
+Congratulations! You could add more endpoints to it in this way.
 
 ### Tutorial 0x01
 This is an advanced tutorial about batch api.
 Batch api introduces a funny concept named `variable binding`.
 
-This means you can bind the result from the previous endpoint    
-and save it to a temporary variable, then offer it to the next endpoints as the initial parameter.
+This means you can bind the result data from the previous endpoint    
+and save it to a temporary variable, then pass it to another next endpoint as the initial parameter.
 
 It's a little bit complex than tutorial 0x00.
 ```jsonc
@@ -75,13 +75,13 @@ It's a little bit complex than tutorial 0x00.
 
 `{"$sid": "id"}` stored a pair of the key and value.
 The key "$sid" is a temporary variable we used.   
-And the "sid" is actually a javascript expression that can read the data from the current endpoint result.   
-It cut a lot of features and syntaxes to keep context secure.
+The "id" is actually a javascript expression that can read the data from the current endpoint result.   
+It cut down a lot of javascript features and syntaxes to keep context secure.
 
-In short, The expression "id" reads the result from the current endpoint and saves value to the "$sid" variable.   
+In short, The expression "id" reads the result from the current endpoint and saves the value to the "$sid" variable.   
 That's is the "variable binding". It's clear and easy.
 
-In the next, We processing the endpoints one by one, and apply the variable value to the placeholder in the next endpoint url.  
+Next, We process the endpoints one by one and apply the variable value to the placeholder in the next endpoint url.  
 We suppose the $sid is "grievouslady". So the 
 ```
 "endpoint": "song/info?songname=$sid"
@@ -91,7 +91,7 @@ will becomes
 "endpoint": "song/info?songname=grievouslady"
 ```
 
-Bravo! This is not a magic.
+This is not magic.
 
 Finally, The result should be
 ```jsonc
