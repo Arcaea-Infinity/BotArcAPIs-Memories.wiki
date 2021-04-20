@@ -1,6 +1,6 @@
 | arguments   | description | optional |
 |:------------|:------------|:---------|
-|songname     | any song name for fuzzy querying | **NO** |
+|songname     | any song name for fuzzy search | **NO** |
 
 ## Return data
 
