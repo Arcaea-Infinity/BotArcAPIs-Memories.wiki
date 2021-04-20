@@ -1,4 +1,4 @@
-Song database provides all of the song information of Arcaea. Before using the song database you should deploy the service first.
+The Song database provides all of the song information of Arcaea. Before using the song database you should deploy the service first.
 
 There are double ways to load song data in your song database.
 
@@ -6,7 +6,7 @@ There are double ways to load song data in your song database.
 You could [download](../releases) database to `DATABASE_PATH` then override.
 
 ## Using songlist
-Copy songlist file to `DATABASE_PATH` and restart the service, then the script will auto-detect and update the database. This operation will not erase your original data, only compare and update fields as needed. 
+Copy the songlist file to `DATABASE_PATH` and restart the service, then the script will auto-detect and update the database. This operation will not erase your original data, only compare and update fields as needed. 
 
-Using release version of song database for first-time deploying is recommended.   
+Using the release version of the song database for first-time deploying is recommended.   
 You could append your own song alias in the database.
