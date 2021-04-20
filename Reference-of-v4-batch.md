@@ -5,7 +5,25 @@
 Just like its name.   
 Batch api offers you a dexterity way to make api endpoints easier to interop with each other.
 
-### Tutorial 0x00
+## Error status
+| status | description |
+|:-------|:------------|
+|0       | everything is OK |
+|-1      | invalid endpoints |
+|-2      | invalid endpoints |
+|-3      | invalid endpoints |
+|-4      | too many endpoints requested |
+|-5      | invalid bind variables |
+|-6      | bind variables must start with character $ |
+|-233    | unknown error occurred |
+
+In the endpoint
+| status | description |
+|:-------|:------------|
+|-1      | run expression failed |
+|-2      | endpoint not found |
+
+## Tutorial 0x00
 We need a piece of json string that defined the endpoints we want to request.
 ```jsonc
 [
@@ -51,7 +69,7 @@ Send the request and got the result
 ```
 Congratulations! You could add more endpoints to it in this way up to the [BOTARCAPI_BATCH_MAX_ENDPOINTS]() limit.
 
-### Tutorial 0x01
+## Tutorial 0x01
 This is an advanced tutorial about batch api.  
 Batch api introduces a funny concept named `variable binding`.
 
@@ -89,7 +107,6 @@ will becomes
 ```
 
 Our variable has been applied in the next endpoint. 
-The number of the variable binding is unlimited, So you can add more bindings into an endpoint.
 
 Finally, The result should be
 ```jsonc
@@ -159,12 +176,9 @@ Finally, The result should be
 
 ```
 
-## Error status
-| status | description |
-|:-------|:------------|
-|0       | everything is OK |
-|-1      | invalid range of start |
-|-2      | invalid range of end |
-|-3      | internal error |
-|-4      | internal error |
-|-233    | unknown error occurred |
+The number of the variable binding is unlimited,  
+So you can add more bindings into an endpoint like   
+`{"$alice": "alice", "$bob": "bob", "$charlie": "charlie"}`
+
+Enojoy!
+
