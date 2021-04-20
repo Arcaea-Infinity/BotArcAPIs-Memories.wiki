@@ -1,13 +1,14 @@
 | arguments   | description | optional |
 |:------------|:------------|:---------|
-|usercode     | 9-digit user code | **NO** |
+|user         | user name or 9-digit user code | **YES, while passing usercode** |
+|usercode     | 9-digit user code | **YES, while passing user** |
 |songname     | any song name for fuzzy querying | **NO** |
 |difficulty   | accept format are **0/1/2/3** or **pst/prs/ftr/byn** or **past/present/future/beyond** | **NO** |
 
 ## Return data
 
 **format follows the original arcapi**
- - automatically calculate score rating and placed in `rating`
+ - automatically calculate score rating and place in `rating`
 
 ```cjson
 {
