@@ -43,7 +43,7 @@ Finally, we got
 Then add the api link ahead of the string  
  - https://example.com/v4/batch?calls= **%5B%7B%22id%22%3A%200%2C%22endpoint%22%3A%20%22song%2Frandom%22%7D%5D**
 
-Send the request and got the result
+Send the request and received the result
 ```jsonc
 {
     "status": 0,
@@ -67,7 +67,7 @@ Send the request and got the result
     ]
 }
 ```
-Congratulations! You could add more endpoints to it in this way up to the [BOTARCAPI_BATCH_MAX_ENDPOINTS](./Global-Config) limit.
+Congratulations! You could add more endpoints to it in this way under the [BOTARCAPI_BATCH_MAX_ENDPOINTS](./Global-Config) limit.
 
 ## Tutorial 0x01
 This is an advanced tutorial about batch api.  
@@ -180,5 +180,5 @@ The number of the variable binding is unlimited,
 So you can add more bindings into an endpoint like   
 `{"$alice": "alice", "$bob": "bob", "$charlie": "charlie"}`
 
-Enojoy!
+Enjoy!
 
