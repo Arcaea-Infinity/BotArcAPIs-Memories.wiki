@@ -3,7 +3,8 @@
 | start       | range of start | **NO** |
 | end         | range of end   | **YES** |
 
-Return all of the song ids who matched the given rating range.
+## Explain
+Return all the song ids who matched the given rating range.
 
 ## Return data
 
