@@ -38,18 +38,24 @@
 | status | description |
 |:-------|:------------|
 |0       | everything is OK |
-|-1      | invalid usercode |
-|-2      | invalid songname |
-|-3      | invalid difficulty |
-|-4      | invalid difficulty (map format failed) |
-|-5      | this song is not recorded in the database |
-|-6      | too many records |
-|-7      | internal error |
-|-8      | this song has no beyond level |
+|-1      | invalid username or usercode |
+|-2      | invalid usercode |
+|-3      | invalid songname |
+|-4      | invalid difficulty |
+|-5      | invalid difficulty (map format failed) |
+|-6      | this song is not recorded in the database |
+|-7      | too many records |
+|-8      | internal error |
+|-9      | this song has no beyond level |
 |-9      | allocate an arc account failed |
-|-10     | clear friend list failed |
-|-11     | add friend failed |
-|-12     | internal error occurred |
+|-10     | internal error occurred |
+|-11     | user not found |
+|-12     | too many users |
 |-13     | internal error occurred |
-|-14     | not played yet |
+|-14     | clear friend list failed |
+|-15     | allocate an arc account failed |
+|-16     | add friend failed |
+|-17     | internal error occurred |
+|-18     | internal error occurred |
+|-19     | not played yet |
 |-233    | unknown error occurred |
