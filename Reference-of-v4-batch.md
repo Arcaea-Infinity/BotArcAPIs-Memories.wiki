@@ -49,14 +49,11 @@ Send the request and got the result
     ]
 }
 ```
-Congratulations! You could add more endpoints to it in this way.
+Congratulations! You could add more endpoints to it in this way up to the [BOTARCAPI_BATCH_MAX_ENDPOINTS]() limit.
 
 ### Tutorial 0x01
-This is an advanced tutorial about batch api.
+This is an advanced tutorial about batch api.  
 Batch api introduces a funny concept named `variable binding`.
-
-This means you can bind the result data from the previous endpoint    
-and save it to a temporary variable, then pass it to another next endpoint as the initial parameter.
 
 It's a little bit complex than tutorial 0x00.
 ```jsonc
@@ -75,23 +72,23 @@ It's a little bit complex than tutorial 0x00.
 
 `{"$sid": "id"}` stored a pair of the key and value.
 The key "$sid" is a temporary variable we used.   
-The "id" is actually a javascript expression that can read the data from the current endpoint result.   
-It cut down a lot of javascript features and syntaxes to keep context secure.
+The "id" is actually a javascript expression that can access the result of the current endpoint.   
+It cut down a lot of javascript features and syntaxes to keep context safe.
 
-In short, The expression "id" reads the result from the current endpoint and saves the value to the "$sid" variable.   
+In short, The expression "id" reads the data from the current endpoint and saves the value to the "$sid" variable.   
 That's is the "variable binding". It's clear and easy.
 
-Next, We process the endpoints one by one and apply the variable value to the placeholder in the next endpoint url.  
-We suppose the $sid is "grievouslady". So the 
+Next, BotArcAPI will process the endpoints one by one and apply the variable value to the placeholder in the next endpoint url.  
+We suppose the $sid now is "grievouslady". So the endpoint
 ```
-"endpoint": "song/info?songname=$sid"
+"song/info?songname=$sid"
 ```
 will becomes
 ```
-"endpoint": "song/info?songname=grievouslady"
+"song/info?songname=grievouslady"
 ```
 
-This is not magic.
+Our variable has been applied in the next endpoint. 
 
 Finally, The result should be
 ```jsonc
