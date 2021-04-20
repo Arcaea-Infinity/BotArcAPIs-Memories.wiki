@@ -47,7 +47,6 @@
 |-7      | too many records |
 |-8      | internal error |
 |-9      | this song has no beyond level |
-|-9      | allocate an arc account failed |
 |-10     | internal error occurred |
 |-11     | user not found |
 |-12     | too many users |
