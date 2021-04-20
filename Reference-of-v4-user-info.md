@@ -1,7 +1,11 @@
 | arguments   | description | optional |
 |:------------|:------------|:---------|
-|usercode     | 9-digit user code | **NO** |
+|user         | user name or 9-digit user code | **YES, while passing usercode** |
+|usercode     | 9-digit user code | **YES, while passing user** |
 |recent       | number, range 0-7. The number of recently played songs expected  | **YES** |
+
+## Explain
+Search and return user info.
 
 ## Return data
 
@@ -10,7 +14,7 @@
  - `recent_score` changed to an array, may be null.
  - The items in `recent_score` may be less than expected.
  - The recent records in `recent_score` come from the local database.   
-   When someone triggered the search, it will be updated. Is NOT arcapi hack.
+   While someone triggered the search, it will be updated automatically. It's NOT an arcapi hack.
 
 ```cjson
 {
