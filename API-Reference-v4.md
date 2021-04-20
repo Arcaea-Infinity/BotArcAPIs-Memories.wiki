@@ -1,6 +1,6 @@
 ### User Info API
-- [v4/user/best](Reference-of-v4-user-best)
-- [v4/user/best30](Reference-of-v4-user-best30)
+- [v4/user/best](Reference-of-v4-user-best) *(changed)*
+- [v4/user/best30](Reference-of-v4-user-best30) *(changed)*
 - [v4/user/info](Reference-of-v4-user-info) *(changed)*
 
 ### Song Info API
