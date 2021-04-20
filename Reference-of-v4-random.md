@@ -3,6 +3,10 @@
 |start        | range of start | **YES** when `end` is not passed in  |
 |end          | range of end | **YES** |
 
+## Explain
+Roll a song from a given difficulty range
+
+## Return data
  - The default range is 2 to 23.  
    For easier storage and higher compatibility  
    We make the song rating table from  
@@ -18,8 +22,6 @@
 
  - We removed the full song info output feature in this version.  
    Make it clean and dry. If you want to get the song info in the same request, Please reference the [batch api](./Reference-of-v4-batch).
-
-## Return data
 
 ```jsonc
 {
