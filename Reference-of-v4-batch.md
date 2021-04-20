@@ -2,6 +2,7 @@
 |:------------|:------------|:---------|
 | calls       | A batch of endpoints defined in a json string   |  **NO**  |
 
+## Explain
 Just like its name.   
 Batch api offers you a dexterity way to make api endpoints easier to interop with each other.
 
