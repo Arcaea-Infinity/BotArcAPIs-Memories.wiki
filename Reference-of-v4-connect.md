@@ -1,3 +1,4 @@
+## Explain
 Generate the connect password.  
 See [https://lowest.world/connect](https://lowest.world/connect) for more information.
 
