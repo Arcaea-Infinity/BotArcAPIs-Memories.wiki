@@ -20,6 +20,7 @@ Batch api offers you a dexterity way to make api endpoints easier to interop wit
 In the endpoint
 | status | description |
 |:-------|:------------|
+|0       | everything is OK |
 |-1      | run expression failed |
 |-2      | endpoint not found |
 
