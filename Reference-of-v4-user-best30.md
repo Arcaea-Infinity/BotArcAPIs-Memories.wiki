@@ -45,17 +45,22 @@
 | status | description |
 |:-------|:------------|
 |0       | everything is OK |
-|-1      | invalid usercode |
-|-2      | allocate an arc account failed |
-|-3      | clear friend list failed |
-|-4      | add friend failed |
-|-5      | internal error occurred |
-|-6      | not played yet |
-|-7      | internal error occurred |
-|-8      | internal error occurred |
-|-9      | internal error occurred |
+|-1      | invalid username or usercode |
+|-2      | invalid usercode
+|-3      | internal error occurred
+|-4      | user not found
+|-5      | too many users
+|-6      | internal error occurred
+|-7      | allocate an arc account failed |
+|-8      | clear friend list failed |
+|-9      | add friend failed |
 |-10     | internal error occurred |
-|-11     | querying best30 failed |
+|-11     | not played yet |
 |-12     | internal error occurred |
-|-13     | querying best30 failed |
+|-13     | internal error occurred |
+|-14     | internal error occurred |
+|-15     | internal error occurred |
+|-16     | querying best30 failed |
+|-17     | internal error occurred |
+|-18     | querying best30 failed |
 |-233    | unknown error occurred |
