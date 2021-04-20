@@ -1,3 +1,4 @@
+## Explain
 Fetch the latest release and offer a direct download url.
 
 ## Return data
