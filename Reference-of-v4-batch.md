@@ -35,7 +35,7 @@ We need a piece of json string that defined the endpoints we want to request.
 ```
 
 Then remove all the blanks from the json.   
-Next, process it via the `encodeURIComponent` function.
+Next, process it via the [encodeURIComponent](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent) function.
 
 Finally, we got
  - %5B%7B%22id%22%3A%200%2C%22endpoint%22%3A%20%22song%2Frandom%22%7D%5D
@@ -88,7 +88,7 @@ It's a little bit complex than tutorial 0x00.
 ]
 ```
 
-`{"$sid": "id"}` stored a pair of the key and value.
+`{"$sid": "id"}` stored a key-value pair.
 The key "$sid" is a temporary variable we used.   
 The "id" is actually a javascript expression that can access the result of the current endpoint.   
 It cut down a lot of javascript features and syntaxes to keep context safe.
