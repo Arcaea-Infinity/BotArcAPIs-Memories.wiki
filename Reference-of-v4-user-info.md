@@ -70,11 +70,16 @@ Search and return user info.
 | status | description |
 |:-------|:------------|
 |0       | everything is OK |
-|-1      | invalid usercode |
-|-2      | invalid recent number |
+|-1      | invalid username or usercode |
+|-2      | invalid usercode |
 |-3      | invalid recent number |
-|-4      | allocate an arc account failed |
-|-5      | clear friend list failed |
-|-6      | add friend failed |
-|-7      | internal error occurred |
+|-4      | invalid recent number |
+|-5      | internal error occurred |
+|-6      | user not found |
+|-7      | too many users |
+|-8      | user not found |
+|-9      | allocate an arc account failed |
+|-10     | clear friend list failed |
+|-11     | add friend failed |
+|-12     | internal error occurred |
 |-233    | unknown error occurred |
