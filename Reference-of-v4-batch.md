@@ -67,7 +67,7 @@ Send the request and got the result
     ]
 }
 ```
-Congratulations! You could add more endpoints to it in this way up to the [BOTARCAPI_BATCH_MAX_ENDPOINTS]() limit.
+Congratulations! You could add more endpoints to it in this way up to the [BOTARCAPI_BATCH_MAX_ENDPOINTS](./Global-Config) limit.
 
 ## Tutorial 0x01
 This is an advanced tutorial about batch api.  
