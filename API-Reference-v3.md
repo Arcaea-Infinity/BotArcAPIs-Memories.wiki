@@ -1,3 +1,5 @@
+> Next API version is **[v4](API-Reference-v4)**  
+
 ### Standard API
 - [v3/userinfo](Reference-of-v3-userinfo)
 - [v3/userbest](Reference-of-v3-userbest)
