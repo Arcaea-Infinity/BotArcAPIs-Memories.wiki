@@ -5,6 +5,9 @@
 |songname     | any song name for fuzzy querying | **NO** |
 |difficulty   | accept format are **0/1/2/3** or **pst/prs/ftr/byn** or **past/present/future/beyond** | **NO** |
 
+## Explain
+Search and return the best score that the user submitted to the server.
+
 ## Return data
 
 **format follows the original arcapi**
