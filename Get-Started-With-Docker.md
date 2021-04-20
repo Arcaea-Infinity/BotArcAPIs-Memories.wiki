@@ -1,5 +1,5 @@
-## Out Of The Box
-A easy and fast way to construct a docker container and deploy your service quickly
+## Docker Compose
+An easy and fast way to construct a docker container and deploy your service quickly
 ```bash
 $ docker-compose up -d
 ```
@@ -38,10 +38,10 @@ services:
     ports:
       - '8000:80'
 ```
-You should using persistent storage to protect your data **otherwise your data will loss when docker container exit**
+You should use persistent storage to protect your data **otherwise, your data will lose when docker container exit**
 
 ### BOTARCAPI_CONFIG
 this is an environment variable which storage a json 
-used to passing your custom config to framework
+used to passing your custom config to the framework
 
 [Click here](Global-Config) to view all available field
