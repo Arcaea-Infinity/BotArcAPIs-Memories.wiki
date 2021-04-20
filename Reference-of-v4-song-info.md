@@ -2,6 +2,9 @@
 |:------------|:------------|:---------|
 |songname     | any song name for fuzzy search | **NO** |
 
+## Explain
+Search and return the song info.
+
 ## Return data
 
 **format follows the songlist file**
