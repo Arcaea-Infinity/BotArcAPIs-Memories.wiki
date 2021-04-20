@@ -79,7 +79,7 @@ In short, The expression "id" reads the data from the current endpoint and saves
 That's is the "variable binding". It's clear and easy.
 
 Next, BotArcAPI will process the endpoints one by one and apply the variable value to the placeholder in the next endpoint url.  
-We suppose the $sid now is "grievouslady". So the endpoint
+We suppose the "$sid" now is "grievouslady". So the endpoint
 ```
 "song/info?songname=$sid"
 ```
@@ -89,6 +89,7 @@ will becomes
 ```
 
 Our variable has been applied in the next endpoint. 
+The number of the variable binding is unlimited, So you can add more bindings into an endpoint.
 
 Finally, The result should be
 ```jsonc
