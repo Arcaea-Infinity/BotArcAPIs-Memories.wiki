@@ -20,7 +20,7 @@ $ npm i -g node-pre-gyp
 $ cd ./botarcapi \
   && npm i \
   && npm i -g typescript \
-  && tsc --build tsconfig.json
+  && tsc --build .
 ```
 
 ## Start service
