@@ -3,6 +3,9 @@
 |user         | user name or 9-digit user code | **YES, while passing usercode** |
 |usercode     | 9-digit user code | **YES, while passing user** |
 
+## Explain
+Search and calculate user best30 table and recent 10 average.
+
 ## Return data
 
 **format follows the original arcapi**
