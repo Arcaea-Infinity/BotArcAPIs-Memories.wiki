@@ -1,6 +1,7 @@
 | arguments   | description | optional |
 |:------------|:------------|:---------|
-|usercode     | 9-digit user code | **NO** |
+|user         | user name or 9-digit user code | **YES, while passing usercode** |
+|usercode     | 9-digit user code | **YES, while passing user** |
 
 ## Return data
 
