@@ -180,7 +180,7 @@ Finally, The result should be
 
 The number of the variable binding is unlimited,  
 So you can add more bindings into an endpoint like   
-`{"$alice": "alice", "$bob": "bob", "$charlie": "charlie"}`
+`{"$alice": "alice", "$bob": "bob[0].foo", "$charlie": "charlie.foo.bar[1]"}`
 
 Enjoy!
 
