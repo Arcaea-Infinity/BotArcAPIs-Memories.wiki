@@ -21,7 +21,7 @@ Roll a song from a given difficulty range.
    As you can see, now the range is 2 to 23.
 
  - We removed the full song info output feature in this version.  
-   Make it clean and dry. If you want to get the song info in the same request, Please reference the [batch api](./Reference-of-v4-batch).
+   Make it clean and dry. If you want to get the song info in the same request, Please reference the [batch api](./Reference-of-v4-batch#tutorial-0x01).
 
 ```jsonc
 {
