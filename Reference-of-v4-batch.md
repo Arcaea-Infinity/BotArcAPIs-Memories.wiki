@@ -93,7 +93,7 @@ It's a little bit complex than tutorial 0x00.
 `{"$sid": "id"}` stored a key-value pair.
 The key "$sid" is a temporary variable we used.   
 The "id" is actually a javascript expression that can access the result of the current endpoint.   
-It's designed for reading the data. This means you cannot assign or create a variable, calling a function, even make a loop in it like the generic javascript expression.
+It's designed for reading the data only. This means you cannot assign or create a variable, calling a function, even make a loop in it like the generic javascript expression.
 
 In short, The expression "id" reads the data from the current endpoint and saves the value to the "$sid" variable.   
 That's is the "variable binding". It's clear and easy.
