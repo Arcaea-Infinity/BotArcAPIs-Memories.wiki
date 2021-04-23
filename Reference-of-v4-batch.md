@@ -6,6 +6,10 @@
 Just like its name.   
 Batch api offers you a dexterity way to make api endpoints easier to interop with each other.
 
+[Tutorial 0x00](./Tutorial-0x00) Simple way to use batch api  
+[Tutorial 0x01](./Tutorial-0x01) Variable binding  
+[Tutorial 0x02](./Tutorial-0x02) Interop with forward api  
+
 ## Error status
 | status | description |
 |:-------|:------------|
