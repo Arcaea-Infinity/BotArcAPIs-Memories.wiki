@@ -5,7 +5,11 @@ List of all available fields
 | SERVER_PORT         | port to provide your service |
 | BOTARCAPI_WHITELIST | whitelist in regex array<br/> if set '[]' will accept all requests |
 | BOTARCAPI_VERSTR    | specific version and name you love |
-| BOTARCAPI_BATCH_MAX_ENDPOINTS | max of endpoint limitation for batch api |
+| BOTARCAPI_BATCH_ENDPOINTS_MAX | max of endpoint limitation for batch api |
+| BOTARCAPI_FORWARD_WHITELIST | forwarding whitelist |
+| BOTARCAPI_FORWARD_TIMESEC_MAX | valid time for the token |
+| BOTARCAPI_FORWARD_TIMESEC_DEFAULT | default valid time for the token |
+| BOTARCAPI_FORWARD_FEED_MAX | number of times the callers can extend the valid time of the token |
 | ARCAPI_RETRY        | retry count when request failing |
 | ARCAPI_VERSION      | latest Arcaea api version |
 | ARCAPI_APPVERSION   | latest Arcaea client version |
