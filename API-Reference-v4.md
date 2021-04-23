@@ -9,7 +9,7 @@
 - [v4/song/random](Reference-of-v4-random)  *(changed)*
 - [v4/song/rating](Reference-of-v4-rating)  *(new)*
 
-### Forward API (not yet)
+### Forward API
 - [v4/forward/alloc](Reference-of-v4-arc-alloc)
 - [v4/forward/forward](Reference-of-v4-arc-forward)
 - [v4/forward/recycle](Reference-of-v4-arc-recycle)
