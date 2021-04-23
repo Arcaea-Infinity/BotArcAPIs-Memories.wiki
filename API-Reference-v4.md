@@ -13,6 +13,7 @@
 - [v4/forward/alloc](Reference-of-v4-arc-alloc)
 - [v4/forward/forward](Reference-of-v4-arc-forward)
 - [v4/forward/recycle](Reference-of-v4-arc-recycle)
+- [v4/forward/feed](Reference-of-v4-arc-feed)
 
 ### Others
 - [v4/batch](Reference-of-v4-batch)  *(new)*
