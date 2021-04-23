@@ -210,7 +210,7 @@ This is what the endpoints look like
 In this tutorial, we bind the access token from `forward/alloc`.  
 Then apply it to the url we want to forward. Finally, recycle the token.
 
-If no errors happened. We will get
+If no errors happened, We will get
 ```jsonc
 {
     "status": 0,
