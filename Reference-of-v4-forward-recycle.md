@@ -4,7 +4,7 @@
 
 ## Explain
 Returns the access token before the time limit is exceeded.  
-**All the [forward](Reference-of-v4-arc-forward) requests will fail after the access token is recycled.**
+**All the [forward](Reference-of-v4-forward-forward) requests will fail after the access token is recycled.**
 
 ## Return data
 
