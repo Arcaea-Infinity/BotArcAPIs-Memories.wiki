@@ -24,5 +24,5 @@ Return the new valid time after a feed.
 |:-------|:------------|
 |0       | everything is OK |
 |-1      | invalid token |
-|-2      | invalid token |
+|-2      | feed token failed |
 |-233    | unknown error occurred |
