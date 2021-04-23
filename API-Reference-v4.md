@@ -2,6 +2,7 @@
 - [v4/user/best](Reference-of-v4-user-best) *(changed)*
 - [v4/user/best30](Reference-of-v4-user-best30) *(changed)*
 - [v4/user/info](Reference-of-v4-user-info) *(changed)*
+- [v4/user/history](Reference-of-v4-user-history) *(planning)*
 
 ### Song Info API
 - [v4/song/alias](Reference-of-v4-song-alias)  *(changed)*
