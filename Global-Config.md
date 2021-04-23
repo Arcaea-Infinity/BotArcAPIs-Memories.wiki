@@ -14,6 +14,7 @@ List of all available fields
 | ARCAPI_VERSION      | latest Arcaea api version |
 | ARCAPI_APPVERSION   | latest Arcaea client version |
 | ARCAPI_USERAGENT    | user-agent for Arcaea client |
+| ARCAPI_AGGREGATE_LIMITATION | number of endpoint in aggregate. DO NOT CHANGE it if you don't know its meaning |
 | ARCAPI_URL          | URL of the arcapi | 
 | DATABASE_PATH       | path to save database files |
 | LOG_LEVEL           | log level. range 0 to 3, 0 will output all of the messages |
