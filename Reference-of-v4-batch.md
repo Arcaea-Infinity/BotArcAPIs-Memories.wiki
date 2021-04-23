@@ -184,3 +184,98 @@ So you can add more bindings into an endpoint like
 
 Enjoy!
 
+## Tutorial 0x02
+This tutorial tells you how to interop between batch api and forward api.  
+It's so easy if you have read and understood what is the `variable binding`.
+
+This is what the endpoints look like
+```
+[
+  {
+    "id": 0,
+    "bind": {"$token": "access_token"},
+    "endpoint": "forward/alloc"
+  },
+  {
+    "id": 1,
+    "endpoint": "forward/forward/user/me?token=$token"
+  },
+  {
+    "id": 2,
+    "endpoint": "forward/recycle?token=$token"
+  }
+]
+```
+
+In this tutorial, we bind the access token from `forward/alloc`.  
+Then apply it to the url we want to forward. Finally, recycle the token.
+
+If no errors happened. We will get
+```jsonc
+{
+    "status": 0,
+    "content": [
+        {
+            "id": 0,
+            "result": {
+                "status": 0,
+                "content": {
+                    "access_token": "1e7a2b575f9dba431cb9711c00bce973",
+                    "valid_time": 10
+                }
+            }
+        },
+        {
+            "id": 1,
+            "result": {
+                "status": 0,
+                "content": {
+                    "success": true,
+                    "value": {
+                        "is_aprilfools": false,
+                        "curr_available_maps": [],
+                        "character_stats": [],
+                        "friends": [],
+                        "settings": {
+                            "favorite_character": -1,
+                            "is_hide_rating": false
+                        },
+                        "user_id": 233,
+                        "name": "233",
+                        "user_code": "233",
+                        "display_name": "233",
+                        "ticket": 0,
+                        "character": 0,
+                        "is_locked_name_duplicate": false,
+                        "is_skill_sealed": false,
+                        "current_map": "",
+                        "prog_boost": 0,
+                        "next_fragstam_ts": -1,
+                        "max_stamina_ts": 233,
+                        "stamina": 12,
+                        "world_unlocks": [],
+                        "world_songs": [],
+                        "singles": [],
+                        "packs": [],
+                        "characters": [0, 1],
+                        "cores": [],
+                        "recent_score": [],
+                        "max_friend": 10,
+                        "rating": 0,
+                        "join_date": 233
+                    }
+                }
+            }
+        },
+        {
+            "id": 2,
+            "result": {
+                "status": 0,
+                "content": null
+            }
+        }
+    ]
+}
+```
+
+
