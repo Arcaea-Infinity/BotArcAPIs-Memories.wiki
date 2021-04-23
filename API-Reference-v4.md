@@ -6,14 +6,14 @@
 ### Song Info API
 - [v4/song/alias](Reference-of-v4-song-alias)  *(changed)*
 - [v4/song/info](Reference-of-v4-song-info)
-- [v4/song/random](Reference-of-v4-random)  *(changed)*
-- [v4/song/rating](Reference-of-v4-rating)  *(new)*
+- [v4/song/random](Reference-of-v4-song-random)  *(changed)*
+- [v4/song/rating](Reference-of-v4-song-rating)  *(new)*
 
 ### Forward API
-- [v4/forward/alloc](Reference-of-v4-arc-alloc)
-- [v4/forward/forward](Reference-of-v4-arc-forward)
-- [v4/forward/recycle](Reference-of-v4-arc-recycle)
-- [v4/forward/feed](Reference-of-v4-arc-feed)  *(new)*
+- [v4/forward/alloc](Reference-of-v4-forward-alloc)
+- [v4/forward/forward](Reference-of-v4-forward-forward)
+- [v4/forward/recycle](Reference-of-v4-forward-recycle)
+- [v4/forward/feed](Reference-of-v4-forward-feed)  *(new)*
 
 ### Others
 - [v4/batch](Reference-of-v4-batch)  *(new)*
