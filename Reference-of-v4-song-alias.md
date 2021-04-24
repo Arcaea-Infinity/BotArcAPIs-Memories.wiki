@@ -31,5 +31,6 @@ Return all of the aliases about this song.
 |:-------|:------------|
 |0       | everything is OK |
 |-1      | invalid song id |
-|-2      | no result |
+|-2      | internal error |
+|-3      | no result |
 |-233    | unknown error occurred |
