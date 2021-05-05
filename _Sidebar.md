@@ -2,7 +2,7 @@
 - [Deploy](Get-Started)
   + [Get Started](Get-Started)
   + [Get Started With Docker](Get-Started-With-Docker)
-  + [Get Started With Binary (not yet)](Get-Started-With-Binary)
+  + [Get Started With Binary](Get-Started-With-Binary)
   + [Song Database](Song-Database)
   + [Global Config](Global-Config)
 - [API Reference v4](API-Reference-v4)
