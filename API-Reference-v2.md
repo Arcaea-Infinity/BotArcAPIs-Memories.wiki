@@ -1,5 +1,3 @@
-> Latest API version is **[v4](API-Reference-v4)**  
-
 ### Standard API
 - [v2/userinfo](Reference-of-v2-userinfo)
 - [v2/userbest](Reference-of-v2-userbest)
