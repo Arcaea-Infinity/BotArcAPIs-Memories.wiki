@@ -5,7 +5,7 @@
   + [Get Started With Binary (not yet)](Get-Started-With-Binary)
   + [Song Database](Song-Database)
   + [Global Config](Global-Config)
-- [Obsolete APIs](Old-APIs)
+- [Obsoleted APIs](Obsoleted-APIs)
 - [API Reference v4](API-Reference-v4)
   + [v4/user/best](Reference-of-v4-user-best)
   + [v4/user/best30](Reference-of-v4-user-best30)
