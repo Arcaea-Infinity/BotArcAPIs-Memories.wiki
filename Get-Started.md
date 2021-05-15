@@ -10,7 +10,7 @@ $ sudo apt install nodejs npm
 #### Windows
 [Click here](https://nodejs.org) to download latest stable version
 
-Maybe you need to install `node-pre-gyp` to compiling sqlite3 and sqlite-async node module
+You might need to install `node-pre-gyp` to compiling sqlite3 and sqlite-async node module
 ```bash
 $ npm i -g node-pre-gyp
 ```
