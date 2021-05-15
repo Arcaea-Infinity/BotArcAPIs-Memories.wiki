@@ -12,11 +12,13 @@ List of all available fields
 | BOTARCAPI_FORWARD_FEED_MAX | number of times the callers can extend the valid time of the token |
 | BOTARCAPI_USERBEST_HISTORY_MAX | max of quantity limitation for user history |
 | BOTARCAPI_USERBEST_HISTORY_DEFAULT | default quantity for user history |
+| BOTARCAPI_AGGREGATE_LIMITATION | number of endpoint in aggregate. DO NOT CHANGE it if you don't know its meaning |
+| BOTARCAPI_AGGREGATE_ENABLED | sending only one 'compose/aggregate' request instead of sending a huge of requests to arcapi |
+| BOTARCAPI_AGGREGATE_CONCURRENT | send requests concurrently only valid on 'BOTARCAPI_AGGREGATE_ENABLED' set to false |
 | ARCAPI_RETRY        | retry count when request failing |
 | ARCAPI_VERSION      | latest Arcaea api version |
 | ARCAPI_APPVERSION   | latest Arcaea client version |
 | ARCAPI_USERAGENT    | user-agent for Arcaea client |
-| ARCAPI_AGGREGATE_LIMITATION | number of endpoint in aggregate. DO NOT CHANGE it if you don't know its meaning |
 | ARCAPI_URL          | URL of the arcapi | 
 | DATABASE_PATH       | path to save database files |
 | LOG_LEVEL           | log level. range 0 to 3, 0 will output all of the messages |
