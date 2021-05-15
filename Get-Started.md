@@ -10,7 +10,7 @@ $ sudo apt install nodejs npm
 #### Windows
 [Click here](https://nodejs.org) to download latest stable version
 
-You might need to install `node-pre-gyp` to compiling sqlite3 and archash4fall native extensions.
+You might need to install `node-pre-gyp` to compile the native extensions such as sqlite3 and archash4fall.
 ```bash
 $ npm i -g node-pre-gyp
 ```
