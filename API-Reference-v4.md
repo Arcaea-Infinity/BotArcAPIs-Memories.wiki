@@ -17,7 +17,6 @@
 - [v4/forward/feed](Reference-of-v4-forward-feed)  *(new)*
 
 ### Others
-- [v4/passthrough](Reference-of-v4-passthrough)  (planning)
 - [v4/batch](Reference-of-v4-batch)  *(new)*
 - [v4/connect](Reference-of-v4-connect)
 - [v4/update](Reference-of-v4-update)
