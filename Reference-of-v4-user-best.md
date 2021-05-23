@@ -2,7 +2,7 @@
 |:------------|:------------|:---------|
 |user         | user name or 9-digit user code | **YES, while passing usercode** |
 |usercode     | 9-digit user code | **YES, while passing user** |
-|songname     | any song name for fuzzy querying | **NO** |
+|songname     | any song name for fuzzy search | **NO** |
 |difficulty   | accept format are **0/1/2/3** or **pst/prs/ftr/byn** or **past/present/future/beyond** | **NO** |
 
 ## Explain
