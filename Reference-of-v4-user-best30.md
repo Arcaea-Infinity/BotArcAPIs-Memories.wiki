@@ -66,4 +66,5 @@ Search and calculate user best30 table and recent 10 average.
 |-16     | querying best30 failed |
 |-17     | internal error occurred |
 |-18     | querying best30 failed |
+|-19     | internal error occurred |
 |-233    | unknown error occurred |
