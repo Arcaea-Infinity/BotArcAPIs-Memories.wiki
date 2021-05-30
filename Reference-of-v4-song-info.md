@@ -32,6 +32,7 @@ Search and return the song info.
         "remote_dl": true,
         "world_unlock": false,
         "date": 1590537604,
+        "version": "3.0",
         "difficulties": [
             {
                 "ratingClass": 0,
