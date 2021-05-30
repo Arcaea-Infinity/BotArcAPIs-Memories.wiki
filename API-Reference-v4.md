@@ -5,6 +5,7 @@
 - [v4/user/history](Reference-of-v4-user-history) *(new)*
 
 ### Song Info API
+- [v4/song/id](Reference-of-v4-song-id)  *(new)*
 - [v4/song/alias](Reference-of-v4-song-alias)  *(changed)*
 - [v4/song/info](Reference-of-v4-song-info)
 - [v4/song/random](Reference-of-v4-song-random)  *(changed)*
