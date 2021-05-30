@@ -10,6 +10,7 @@
   + [v4/user/best30](Reference-of-v4-user-best30)
   + [v4/user/info](Reference-of-v4-user-info)
   + [v4/song/alias](Reference-of-v4-song-alias)
+  + [v4/song/id](Reference-of-v4-song-id)
   + [v4/song/info](Reference-of-v4-song-info)
   + [v4/song/random](Reference-of-v4-song-random)
   + [v4/song/rating](Reference-of-v4-song-rating)
