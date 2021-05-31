@@ -6,7 +6,7 @@
 
 ## Explain
 Search and calculate user best30 table and recent 10 average.  
-The `overflow` option means api can return more scores which rating less than the best30 minimum rating.
+The `overflow` option means api can return more scores which rating below the best30 minimum.
 
 ## Return data
 
